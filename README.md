@@ -33,6 +33,52 @@ Hands-on coding         ████████░░░░░░░░░░�
 
 ---
 
+## 🏆 Certifications
+
+### ☁️ Cloud & Architecture
+
+| | Certification | Issuer | Issued | Expires |
+|:---:|:---|:---|:---:|:---:|
+| <img src="badges/azure-ai.png" height="40" alt="Microsoft"> | [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/CristianoSticca/D76DDBC64CAAA15F) | Microsoft | Jul 2025 | — |
+| <img src="badges/azure-fundamentals.svg" height="40" alt="Microsoft"> | Microsoft Certified: Azure Fundamentals | Microsoft | Mar 2023 | — |
+| <img src="badges/aws-saa.png" height="40" alt="AWS"> | AWS Certified Solutions Architect – Associate | Amazon Web Services | May 2020 | ~~May 2023~~ |
+| ![](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | GCP Developer Enablement Program | Codemotion | Aug 2019 | — |
+
+### 📐 Project, Process & Agile
+
+| | Certification | Issuer | Issued | Expires |
+|:---:|:---|:---|:---:|:---:|
+| <img src="badges/6sigmastudy.png" height="40" alt="6sigmastudy"> | Six Sigma Green Belt (SSGB) | 6sigmastudy | Oct 2025 | Oct 2028 |
+| <img src="badges/pmi.png" height="40" alt="PMI"> | PMI CAPM | Project Management Institute | Oct 2024 | Oct 2027 |
+| <img src="badges/isipm.png" height="40" alt="ISIPM"> | ISIPM Base | ISIPM | Jul 2023 | Jan 2033 |
+| <img src="badges/itil.png" height="40" alt="PeopleCert"> | ITIL v4 Foundation | PeopleCert | May 2023 | May 2026 |
+| <img src="badges/scrum-alliance.png" height="40" alt="Scrum Alliance"> | Certified Scrum Product Owner | Scrum Alliance | Nov 2022 | Sep 2027 |
+| <img src="badges/scrum-institute.png" height="40" alt="Scrum Institute"> | Scrum Master Accredited Certification | International Scrum Institute | Jul 2021 | — |
+
+### 📊 Data & Analytics
+
+| | Certification | Issuer | Issued |
+|:---:|:---|:---|:---:|
+| <img src="badges/sda-bocconi.png" height="40" alt="SDA Bocconi"> | Data Analysis per Manager: Avanzato | SDA Bocconi | Dec 2025 |
+| <img src="badges/sda-bocconi.png" height="40" alt="SDA Bocconi"> | Data Analysis per Manager: Fondamenti | SDA Bocconi | Dec 2025 |
+| <img src="badges/sda-bocconi.png" height="40" alt="SDA Bocconi"> | Fondamenti di Python | SDA Bocconi | Nov 2025 |
+| <img src="badges/sda-bocconi.png" height="40" alt="SDA Bocconi"> | Fondamenti di R per Data Analysis | SDA Bocconi | Oct 2025 |
+
+### 💻 Software Development
+
+| | Certification | Issuer | Issued |
+|:---:|:---|:---|:---:|
+| <img src="badges/microsoft.png" height="40" alt="Microsoft"> | PRO: Designing and Developing Web-based Applications (.NET) | Microsoft | Jul 2009 |
+| <img src="badges/microsoft.png" height="40" alt="Microsoft"> | TS: Microsoft® .NET Framework 2.0 – Web-based Client Development | Microsoft | Jun 2009 |
+
+### 🎓 Other
+
+| | Certification | Issuer | Issued |
+|:---:|:---|:---|:---:|
+| <img src="badges/ais.png" height="40" alt="AIS"> | Qualifica professionale di Sommelier | Associazione Italiana Sommelier | Mar 2025 |
+
+---
+
 ## 📸 Beyond work
 
 When I'm not building pipelines, I'm usually:
