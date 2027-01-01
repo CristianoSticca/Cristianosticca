@@ -50,7 +50,7 @@ Hands-on coding         ████████░░░░░░░░░░�
 
 | | Certification | Issuer | Issued | Expires |
 |:---:|:---|:---|:---:|:---:|
-| <img src="badges/prince2.png" height="40" alt="Prince2"> | [Prince2 Foundation](https://badges.peoplecert.org/Badge/en/2/8ABF6CB3-2C8C-4301-A280-1578026D54B2?1350) | PeopleCert | Dec 2029 |  |
+| <img src="badges/prince2.png" height="40" alt="Prince2"> | [Prince2 Foundation](https://badges.peoplecert.org/Badge/en/2/8ABF6CB3-2C8C-4301-A280-1578026D54B2?1350) | PeopleCert | Dec 2026 | Dec 2029 |
 | <img src="badges/cobit®_5_foundation_badge.png" height="40" alt="COBIT"> | [COBIT 5 Foundation](https://badges.peoplecert.org/Badge/en/2/DF38FE0A-4FBC-4B6E-8DCA-D4891D117F37) | ISACA | Sep 2026 |  |
 | <img src="badges/6sigmastudy.png" height="40" alt="6sigmastudy"> | [Six Sigma Green Belt (SSGB)](https://www.6sigmastudy.com/certification/verify?type=SSGB&number=1111510) | 6sigmastudy | Oct 2025 | Oct 2028 |
 | <img src="badges/pmi.png" height="40" alt="PMI"> | [PMI CAPM](https://www.credly.com/badges/efd61a42-7434-4b96-8590-9233497d505b/public_url) | Project Management Institute | Oct 2024 | Oct 2027 |
